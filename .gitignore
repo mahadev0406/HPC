@@ -1,0 +1,30 @@
+# Compiled Binaries and Objects
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+gmon.out
+
+# Linux / WSL ELF binaries without extensions
+Tutorial_02/Question_1/serial_pi
+Tutorial_02/Question_1/pthread_pi
+Tutorial_02/Question_2/serial_edge
+Tutorial_02/Question_2/pthread_edge
+Tutorial_02/Question_3/dining_philosophers
+
+Lab_06/problem1_hello
+Lab_06/problem2_blocking
+Lab_06/problem3_nonblocking
+Lab_06/problem4_ring
+Lab_06/problem5_grid
+Lab_06/test_mpi
+
+Lab_07/block_cyclic_mpi
+Lab_07/matrix_mul
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
